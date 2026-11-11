@@ -15,6 +15,10 @@ j=d.createElement(s),dl=l!='dataLayer'?'&l='+l:'';j.async=true;j.src=
 <meta name="description" content="For a small kitchen, bakery or food shop: daily HACCP checks — fridges, cooking, cooling, cleaning — ticked on a tablet, with PDF records.">
 <link rel="icon" href="favicon.svg">
 <link rel="stylesheet" href="style.css">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=IBM+Plex+Sans:wght@400;500;600&display=swap">
+<link rel="stylesheet" href="variant.css">
 <script src="smoke.js" defer></script>
 <!-- faq-jsonld:start -->
 <script type="application/ld+json">
@@ -73,38 +77,68 @@ j=d.createElement(s),dl=l!='dataLayer'?'&l='+l:'';j.async=true;j.src=
 height="0" width="0" style="display:none;visibility:hidden"></iframe></noscript>
 <!-- End Google Tag Manager (noscript) -->
 
-<header><div class="wrap">
-  <div class="logo"><a href="index.html" data-ev="click_logo_home">Daily Checks</a></div>
-  <nav class="top"><a href="#what" data-ev="click_nav_what">What you get</a><a href="price.html" data-ev="click_nav_price">Price</a><a href="#example" data-ev="click_nav_example">Example</a><a href="#start" data-ev="click_nav_start">Start</a></nav>
+<header><div class="shell">
+  <a class="home" href="index.html" data-ev="click_logo_home">Daily Checks</a>
+  <nav><a href="#what" data-ev="click_nav_what">What you get</a><a href="price.html" data-ev="click_nav_price">Price</a><a href="#example" data-ev="click_nav_example">Example</a><a href="#start" data-ev="click_nav_start">Start</a></nav>
 </div></header>
 
-<div class="wrap">
-  <div class="hero">
-    <h1>Your daily HACCP checks on a tablet — and the records ready the moment an inspector asks</h1>
-    <p class="sub">For owners of one small kitchen, café, bakery or food shop: the checks you do every day are listed on a phone or tablet, staff tick them off and enter temperatures, anything out of range asks for a corrective action, and the record of every day is kept as a PDF.</p>
-    <a class="cta" href="price.html" data-ev="cta_click">I need this</a>
-    <p class="cta-note">Service in preparation · No payment is accepted on this page</p>
-  </div>
+<main class="shell">
+  <section class="split">
+    <div class="stack">
+      <p class="meta rise"><span class="dot"></span> For owners of one small kitchen</p>
+      <h1 class="rise" style="--i:1" data-len="long">Your daily HACCP checks on a tablet&nbsp;<span class="soft">— and the records ready the moment an inspector asks</span></h1>
+      <p class="rise" style="--i:2">For owners of one small kitchen, café, bakery or food shop: the checks you do every day are listed on a phone or tablet, staff tick them off and enter temperatures, anything out of range asks for a corrective action, and the record of every day is kept as a PDF.</p>
+      <a class="button rise" style="--i:3" href="price.html" data-ev="cta_click">I need this</a>
+      <p class="meta rise" style="--i:4">Service in preparation · No payment is accepted on this page</p>
+    </div>
+    <figure class="window rise" style="--i:2"><svg aria-hidden="true" focusable="false" class="shot" xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1200 800"><rect width="1200" height="800" fill="#eef2f7" /><rect x="80" y="80" width="1040" height="640" rx="24" fill="#ffffff" stroke="#dde2ea" stroke-width="3" /><text x="130" y="160" font-size="40" font-weight="600" fill="#0a1524">Daily Checks</text><line x1="130" y1="210" x2="1080" y2="210" stroke="#dde2ea" stroke-width="3" /><rect x="130" y="260" width="44" height="44" rx="8" fill="#dfe8f7" /><text x="200" y="292" font-size="32" font-weight="600" fill="#0a1524">Opening</text><rect x="130" y="370" width="44" height="44" rx="8" fill="#dfe8f7" /><text x="200" y="402" font-size="32" font-weight="600" fill="#0a1524">fridges</text><rect x="130" y="480" width="44" height="44" rx="8" fill="#dfe8f7" /><text x="200" y="512" font-size="32" font-weight="600" fill="#0a1524">cooking</text><rect x="200" y="580" width="340" height="24" rx="12" fill="#dde2ea" /><rect x="680" y="250" width="390" height="420" rx="20" fill="#dfe8f7" /><text x="710" y="320" font-size="34" font-weight="600" fill="#0a1524">Temperatures</text><circle cx="760" cy="430" r="34" fill="#ffffff" stroke="#dde2ea" stroke-width="3" /><circle cx="900" cy="430" r="34" fill="#12397a" stroke="#dde2ea" stroke-width="3" /><circle cx="1040" cy="430" r="34" fill="#ffffff" stroke="#dde2ea" stroke-width="3" /><circle cx="830" cy="540" r="34" fill="#b9c3d2" stroke="#dde2ea" stroke-width="3" /><circle cx="970" cy="540" r="34" fill="#ffffff" stroke="#dde2ea" stroke-width="3" /></svg></figure>
+    <dl class="facts">
+      <div><dt>For</dt><dd>One small kitchen</dd></div>
+      <div><dt>Checks</dt><dd>Daily HACCP checks</dd></div>
+      <div><dt>Staff</dt><dd>Tick them off</dd></div>
+      <div><dt>App</dt><dd>Is in preparation</dd></div>
+    </dl>
+  </section>
 
   <section id="what" data-view="features_view">
-    <h2>What you get</h2>
-    <div class="grid">
-      <div class="card"><b>Daily check sheets</b><span>Opening, closing, fridges, cooking, cooling and deliveries.</span><br><a class="btn" href="price.html" data-ev="feature_checks">I need this</a></div>
-      <div class="card"><b>Temperatures</b><span>Readings entered, out-of-range values flagged at once.</span><br><a class="btn" href="price.html" data-ev="feature_temps">I need this</a></div>
-      <div class="card"><b>Corrective actions</b><span>What was done when a check failed, with name and time.</span><br><a class="btn" href="price.html" data-ev="feature_actions">I need this</a></div>
-      <div class="card"><b>PDF record</b><span>Every day's checks ready for the Environmental Health Officer.</span><br><a class="btn" href="price.html" data-ev="feature_pdf">I need this</a></div>
+    <div class="stack"><h2>What you get</h2></div>
+    <div class="bento">
+      <article class="tile stack reveal">
+        <div class="art"><svg aria-hidden="true" focusable="false" xmlns="http://www.w3.org/2000/svg" viewBox="0 0 800 600"><rect width="800" height="600" fill="#eef2f7" /><rect x="80" y="70" width="640" height="460" rx="22" fill="#ffffff" stroke="#dde2ea" stroke-width="3" /><text x="120" y="150" font-size="32" font-weight="600" fill="#0a1524">Daily check sheets</text><rect x="120" y="210" width="44" height="44" rx="8" fill="#12397a" /><polyline points="130,232 140,244 156,222" fill="none" stroke="#ffffff" stroke-width="4" /><rect x="184" y="220" width="420" height="24" rx="12" fill="#dde2ea" /><rect x="120" y="310" width="44" height="44" rx="8" fill="#12397a" /><polyline points="130,332 140,344 156,322" fill="none" stroke="#ffffff" stroke-width="4" /><rect x="184" y="320" width="300" height="24" rx="12" fill="#b9c3d2" /><rect x="120" y="410" width="44" height="44" rx="8" fill="#dfe8f7" /><rect x="184" y="420" width="360" height="24" rx="12" fill="#dde2ea" /></svg></div>
+        <h3>Daily check sheets</h3><p>Opening, closing, fridges, cooking, cooling and deliveries.</p>
+        <a class="button quiet" href="price.html" data-ev="feature_checks">I need this</a>
+      </article>
+      <article class="tile stack reveal">
+        <div class="art"><svg aria-hidden="true" focusable="false" xmlns="http://www.w3.org/2000/svg" viewBox="0 0 800 600"><rect width="800" height="600" fill="#eef2f7" /><rect x="80" y="70" width="640" height="460" rx="22" fill="#ffffff" stroke="#dde2ea" stroke-width="3" /><text x="120" y="150" font-size="32" font-weight="600" fill="#0a1524">Temperatures</text><line x1="140" y1="486" x2="620" y2="486" stroke="#dde2ea" stroke-width="4" /><rect x="160" y="310" width="64" height="160" rx="8" fill="#dfe8f7" /><rect x="270" y="230" width="64" height="240" rx="8" fill="#12397a" /><rect x="380" y="350" width="64" height="120" rx="8" fill="#b9c3d2" /><rect x="490" y="270" width="64" height="200" rx="8" fill="#dde2ea" /></svg></div>
+        <h3>Temperatures</h3><p>Readings entered, out-of-range values flagged at once.</p>
+        <a class="button quiet" href="price.html" data-ev="feature_temps">I need this</a>
+      </article>
+      <article class="tile stack reveal">
+        <div class="art"><svg aria-hidden="true" focusable="false" xmlns="http://www.w3.org/2000/svg" viewBox="0 0 800 600"><rect width="800" height="600" fill="#eef2f7" /><rect x="80" y="70" width="640" height="460" rx="22" fill="#ffffff" stroke="#dde2ea" stroke-width="3" /><text x="120" y="150" font-size="32" font-weight="600" fill="#0a1524">Corrective actions</text><rect x="120" y="220" width="320" height="28" rx="10" fill="#dde2ea" /><rect x="120" y="280" width="240" height="28" rx="10" fill="#b9c3d2" /><rect x="120" y="340" width="280" height="28" rx="10" fill="#dde2ea" /><rect x="120" y="400" width="180" height="28" rx="10" fill="#dde2ea" /><circle cx="600" cy="360" r="62" fill="#dfe8f7" /><polyline points="566,360 592,388 640,328" fill="none" stroke="#12397a" stroke-width="8" /></svg></div>
+        <h3>Corrective actions</h3><p>What was done when a check failed, with name and time.</p>
+        <a class="button quiet" href="price.html" data-ev="feature_actions">I need this</a>
+      </article>
+      <article class="tile stack reveal">
+        <div class="art"><svg aria-hidden="true" focusable="false" xmlns="http://www.w3.org/2000/svg" viewBox="0 0 800 600"><rect width="800" height="600" fill="#eef2f7" /><rect x="80" y="70" width="640" height="460" rx="22" fill="#ffffff" stroke="#dde2ea" stroke-width="3" /><text x="120" y="155" font-size="34" font-weight="600" fill="#0a1524">PDF record</text><rect x="120" y="220" width="36" height="36" rx="8" fill="#12397a" /><rect x="176" y="226" width="460" height="24" rx="12" fill="#dde2ea" /><rect x="120" y="300" width="36" height="36" rx="8" fill="#dfe8f7" /><rect x="176" y="306" width="380" height="24" rx="12" fill="#dde2ea" /><rect x="120" y="380" width="36" height="36" rx="8" fill="#dfe8f7" /><rect x="176" y="386" width="420" height="24" rx="12" fill="#dde2ea" /><rect x="120" y="460" width="36" height="36" rx="8" fill="#b9c3d2" /><rect x="176" y="466" width="300" height="24" rx="12" fill="#dde2ea" /></svg></div>
+        <h3>PDF record</h3><p>Every day's checks ready for the Environmental Health Officer.</p>
+        <a class="button quiet" href="price.html" data-ev="feature_pdf">I need this</a>
+      </article>
     </div>
   </section>
 
-  <section id="example" data-view="example_view">
-    <h2>Example (fictional data)</h2>
-    <p class="fine">Bakery with a small café and five staff. In the morning the first person in ticks the opening checks and enters the two fridge temperatures. At noon one fridge reads 7°C; the app asks what was done, and the staff member notes that stock was moved and the door seal checked. When the inspector visits, the owner prints the last three months.</p>
-    <a class="cta" href="price.html" data-ev="click_cta_after_example">Choose your plan</a>
+  <section id="example" data-view="example_view" class="split flip">
+    <div class="stack">
+      <h2>Example</h2>
+      <p>Bakery with a small café and five staff. In the morning the first person in ticks the opening checks and enters the two fridge temperatures. At noon one fridge reads 7°C; the app asks what was done, and the staff member notes that stock was moved and the door seal checked. When the inspector visits, the owner prints the last three months.</p>
+    <a class="button" href="price.html" data-ev="click_cta_after_example">Choose your plan</a>
+    </div>
+<svg aria-hidden="true" focusable="false" class="shot reveal" xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1200 800"><rect width="1200" height="800" fill="#eef2f7" /><line x1="240" y1="150" x2="960" y2="150" stroke="#dde2ea" stroke-width="6" /><circle cx="240" cy="150" r="22" fill="#ffffff" stroke="#12397a" stroke-width="6" /><text x="240" y="230" font-size="34" font-weight="600" fill="#0a1524" text-anchor="middle">opening</text><circle cx="600" cy="150" r="22" fill="#ffffff" stroke="#12397a" stroke-width="6" /><text x="600" y="230" font-size="34" font-weight="600" fill="#0a1524" text-anchor="middle">fridge</text><circle cx="960" cy="150" r="22" fill="#12397a" /><text x="960" y="230" font-size="34" font-weight="600" fill="#0a1524" text-anchor="middle">inspector</text><rect x="120" y="300" width="960" height="420" rx="24" fill="#ffffff" stroke="#dde2ea" stroke-width="3" /><text x="170" y="380" font-size="36" font-weight="600" fill="#0a1524">three months</text><rect x="170" y="440" width="58" height="58" rx="8" fill="#12397a" /><rect x="248" y="440" width="58" height="58" rx="8" fill="#dfe8f7" /><rect x="326" y="440" width="58" height="58" rx="8" fill="#dfe8f7" /><rect x="404" y="440" width="58" height="58" rx="8" fill="#dfe8f7" /><rect x="482" y="440" width="58" height="58" rx="8" fill="#dfe8f7" /><rect x="560" y="440" width="58" height="58" rx="8" fill="#dfe8f7" /><text x="170" y="620" font-size="32" fill="#566174">corrective</text></svg>
   </section>
 <!-- seo-tekst:start -->
-  <section id="opis">
-    <h2>How it works</h2>
-    <p>Every food business in Ireland needs a food safety management system based on HACCP principles, and the Food Safety Authority of Ireland is clear that HACCP is a legal requirement. In practice, for a small kitchen or shop, that means daily checks — and written records showing they were done.</p>
+  <section id="opis" class="split flip">
+    <div class="stack"><h2>How it works</h2></div>
+    <div class="stack">
+      <p>Every food business in Ireland needs a food safety management system based on HACCP principles, and the Food Safety Authority of Ireland is clear that HACCP is a legal requirement. In practice, for a small kitchen or shop, that means daily checks — and written records showing they were done.</p>
     <p>In most small businesses those records are paper sheets on a clipboard: fridge temperatures, cooking and cooling, deliveries, cleaning. Sheets go missing, entries are filled in at the end of the week from memory, and when the Environmental Health Officer asks for the records, the owner goes looking through a drawer.</p>
     <p>The app takes the daily records off paper. You set up the checks your business actually does — opening and closing checks, each fridge and freezer, cooking and reheating, cooling, hot holding, deliveries, cleaning — and how often each one is due.</p>
     <p>Each day the checks appear on a phone or tablet in the kitchen. Staff tick them off and enter temperatures as they go. Each entry is recorded with the time and the name of the person who did it, so the record shows what really happened.</p>
@@ -116,31 +150,34 @@ height="0" width="0" style="display:none;visibility:hidden"></iframe></noscript>
     <p>If you have a second site later, it gets its own checks and records, and you see both on one screen.</p>
     <p>Getting started takes an hour: your fridges and freezers, the checks you do and who does them. It works in the browser on any phone or tablet, with nothing to install.</p>
     <p>The app is built for single small food businesses in Ireland: kitchens, cafés, bakeries and food shops. It is in preparation: we are checking whether businesses need it before it is built. The food business operator remains responsible for its food safety management system.</p>
+    </div>
   </section>
   <section id="faq">
-    <h2>Questions</h2>
-    <h3>Is HACCP a legal requirement in Ireland?</h3>
-    <p>Yes, the FSAI states that food businesses must have a food safety management system based on HACCP principles.</p>
-    <h3>What checks can I record?</h3>
-    <p>Opening and closing, fridges and freezers, cooking, cooling, hot holding, deliveries, cleaning and any others you add.</p>
-    <h3>What happens when a check fails?</h3>
-    <p>The app flags it and asks for the corrective action, recorded with name and time.</p>
-    <h3>Can I show the records to an inspector?</h3>
-    <p>Yes, on the tablet or as a PDF for any period.</p>
-    <h3>Can I use it already?</h3>
-    <p>Not yet. The app is in preparation, and we are checking whether businesses need it.</p>
+    <div class="stack"><h2>Questions</h2></div>
+    <div class="rows">
+      <div class="split flip"><h3>Is HACCP a legal requirement in Ireland?</h3><p>Yes, the FSAI states that food businesses must have a food safety management system based on HACCP principles.</p></div>
+      <div class="split flip"><h3>What checks can I record?</h3><p>Opening and closing, fridges and freezers, cooking, cooling, hot holding, deliveries, cleaning and any others you add.</p></div>
+      <div class="split flip"><h3>What happens when a check fails?</h3><p>The app flags it and asks for the corrective action, recorded with name and time.</p></div>
+      <div class="split flip"><h3>Can I show the records to an inspector?</h3><p>Yes, on the tablet or as a PDF for any period.</p></div>
+      <div class="split flip"><h3>Can I use it already?</h3><p>Not yet. The app is in preparation, and we are checking whether businesses need it.</p></div>
+    </div>
   </section>
 <!-- seo-tekst:end -->
-  <section id="start" data-view="start_view">
-    <h2>Set up your kitchen</h2>
-    <p><label>Staff on a typical day<br><select data-ev-focus="form_start" style="margin-top:6px;padding:8px;font-size:16px"><option value="">— please choose —</option><option>1–2</option><option>3–5</option><option>6–10</option><option>More than 10</option></select></label></p>
-    <a class="cta" href="price.html" data-ev="form_submit_click">Start</a>
+  <section id="start" data-view="start_view" class="split">
+    <div class="stack">
+      <h2>Set up your kitchen</h2>
+    </div>
+    <div class="tile stack">
+      <label>Staff on a typical day<select data-ev-focus="form_start"><option value="">— please choose —</option><option>1–2</option><option>3–5</option><option>6–10</option><option>More than 10</option></select></label>
+      <a class="button" href="price.html" data-ev="form_submit_click">Start</a>
+    </div>
   </section>
-</div>
+</main>
 
-<footer><div class="wrap">
+<footer><div class="shell">
+  <p><b>Daily Checks</b></p>
   <p><a href="privacy.html" data-ev="click_legal_privacy">Privacy</a></p>
-  <p class="muted">Daily check records for your food business. The food business operator remains responsible for its food safety management system.</p>
+  <p>Daily check records for your food business. The food business operator remains responsible for its food safety management system.</p>
 </div></footer>
 
 </body>
